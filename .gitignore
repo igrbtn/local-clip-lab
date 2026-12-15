@@ -1,0 +1,12 @@
+.env
+.env.*
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.mp4
+*.mp3
+*.wav
+*.png
+*.jpg
+*.safetensors
+*.npz

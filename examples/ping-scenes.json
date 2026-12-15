@@ -1,0 +1,219 @@
+{
+ "style": "Dark night scene, natural muted colors, low saturation, dim soft light, consistent lighting and colors throughout, realistic footage, film grain, smooth camera motion.",
+ "key_style": "Night, cinematic film still, anamorphic lens, shallow depth of field, deep indigo and violet palette with cyan and magenta glow, soft bloom, light haze, film grain, photorealistic, highly detailed. No text, no letters.",
+ "beats": {
+  "default": 6,
+  "first": 6,
+  "chorus1": 4,
+  "chorus2": 4
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "part": "intro",
+   "prompt": "A single small glowing point of cyan light appears in total darkness and slowly drifts forward, leaving a soft trail, fine dust particles floating around it."
+  },
+  {
+   "id": 2,
+   "part": "intro",
+   "ref": true,
+   "key": "The exact same woman as in the reference images, identical face, same blonde hair in a messy bun with loose strands, same tattooed forearms, black t-shirt, thin necklace, focused serious concentrated expression, lips closed, not smiling, sits at a desk in a dark apartment at night by a large window with blurred city lights behind the glass, typing on an open laptop, the laptop lid and glowing screen clearly visible from the side, her face lit by the screen, eyes on the screen, medium shot, both hands on the keyboard.",
+   "prompt": "The blonde woman with a messy bun, tattooed forearms and a black t-shirt, with a focused serious expression, types on the laptop, eyes fixed on the screen, city lights twinkle behind the glass, subtle motion, her face stays the same.",
+   "last": true,
+   "full": true
+  },
+  {
+   "id": 3,
+   "part": "intro",
+   "prompt": "Macro shot of a bundle of fiber optic strands, pulses of cyan and magenta light running along the glass threads, slow dolly."
+  },
+  {
+   "id": 4,
+   "part": "verse1",
+   "prompt": "A bright pulse of light races along overhead power lines above a dark empty steppe at night, camera flying alongside it, stars in the sky."
+  },
+  {
+   "id": 5,
+   "part": "verse1",
+   "prompt": "Aerial night flight over a chain of small towns, each one a cluster of warm lights connected by thin glowing lines across the dark land."
+  },
+  {
+   "id": 6,
+   "part": "verse1",
+   "prompt": "Inside a long corridor of server racks, a wave of cyan lights sweeps from the far end towards the camera, rack after rack lighting up."
+  },
+  {
+   "id": 7,
+   "part": "verse1",
+   "prompt": "A glowing pulse travels along a thick cable on the dark ocean floor, small fish scatter, particles drift in the beam of light, slow tracking shot."
+  },
+  {
+   "id": 8,
+   "part": "verse1",
+   "ref": true,
+   "key": "The exact same woman as in the reference images, identical face, same blonde hair in a messy bun with loose strands, same tattooed forearms, black t-shirt, thin necklace, focused serious concentrated expression, lips closed, not smiling, close up in profile in a dark apartment at night by a large window with blurred city lights behind the glass, her forehead resting against the window glass, rain drops on the glass, eyes open looking out into the night.",
+   "prompt": "The blonde woman with a messy bun, tattooed forearms and a black t-shirt, with a focused serious expression, rests her forehead against the window glass, rain drops slowly run down the glass, she slowly blinks, subtle motion, her face stays the same.",
+   "last": true,
+   "full": true
+  },
+  {
+   "id": 9,
+   "part": "verse1",
+   "key": "Close up of a woman's tattooed hands with silver rings typing on the keyboard of an open laptop on a dark desk at night, the laptop screen glowing, a plain white paper coffee cup with steam beside it, shallow focus.",
+   "prompt": "Close up of tattooed hands typing on the laptop keyboard, then the fingers stop and rest still, steam rises from the coffee cup, the screen light flickers softly, shallow focus.",
+   "full": true
+  },
+  {
+   "id": 10,
+   "part": "build",
+   "prompt": "Camera rushes faster and faster through a tunnel made of streaking cyan and magenta light lines, accelerating towards a bright white point ahead."
+  },
+  {
+   "id": 11,
+   "part": "build",
+   "prompt": "A huge satellite dish on a hill slowly turns towards the starry night sky, a red beacon blinking on top, clouds racing in time lapse."
+  },
+  {
+   "id": 12,
+   "part": "chorus1",
+   "prompt": "An expanding ring of cyan light bursts outward over a dark calm lake like a sonar wave, ripples spreading across the water, top down view."
+  },
+  {
+   "id": 13,
+   "part": "chorus1",
+   "prompt": "Dozens of bright light pulses shoot across a dark map-like landscape of glowing city nodes, fast flyover, energetic motion."
+  },
+  {
+   "id": 14,
+   "part": "chorus1",
+   "ref": true,
+   "key": "The exact same woman as in the reference images, identical face, same blonde hair in a messy bun with loose strands, same tattooed forearms, black t-shirt, thin necklace, focused serious concentrated expression, lips closed, not smiling, on a rooftop at night, mid-movement dancing, body turned three quarters, one hand near her hair, the other arm relaxed, both arms and hands clearly visible, eyes closed, city skyline lights blurred behind her, medium shot.",
+   "prompt": "The blonde woman with a messy bun, tattooed forearms and a black t-shirt, with a focused serious expression, dances on the rooftop at night, swaying her shoulders to the beat with her eyes closed, facing the camera, city lights glowing behind, the camera drifts slowly sideways.",
+   "full": true
+  },
+  {
+   "id": 15,
+   "part": "chorus1",
+   "prompt": "A lighthouse on a rocky cape sweeps its beam through night fog, waves crashing below, fast dramatic push in."
+  },
+  {
+   "id": 16,
+   "part": "chorus1",
+   "ref": true,
+   "key": "The exact same woman as in the reference images, identical face, same blonde hair in a messy bun with loose strands, same tattooed forearms, black t-shirt, thin necklace, focused serious concentrated expression, lips closed, not smiling, extreme close up of her blue eye and eyebrow, sharp focus on the iris, a tiny cyan point of light reflected in the pupil, loose blonde strand of hair. Natural light blonde hair in a messy bun, not pink, not red.",
+   "prompt": "Close up of the face of the blonde woman with a focused serious expression looking straight into the camera, she blinks once, a faint cyan light flickers across her eyes, subtle motion, her face stays the same.",
+   "last": true,
+   "full": true
+  },
+  {
+   "id": 17,
+   "part": "chorus1",
+   "prompt": "Sparks of light jump between tall radio towers one after another across a mountain ridge at night, fast pan following them."
+  },
+  {
+   "id": 18,
+   "part": "verse2",
+   "key": "A single wire on wooden poles crossing a dark empty field at night, one small fading point of cyan light on the wire, tall grass, low fog.",
+   "prompt": "The small point of light on the wire slows down, flickers and fades out, wind moves the grass, static camera."
+  },
+  {
+   "id": 19,
+   "part": "verse2",
+   "key": "An abandoned roadside phone booth in the middle of an empty field at night, its lamp glowing weakly, fog drifting around.",
+   "prompt": "The lamp of the phone booth flickers, fog drifts around it, slow orbit around the booth."
+  },
+  {
+   "id": 20,
+   "part": "verse2",
+   "key": "A torn cable hanging from a wooden pole at night in the rain, small sparks at the broken end, low angle.",
+   "prompt": "Small sparks drop from the broken end of the cable into the dark, rain falling, the cable sways slightly."
+  },
+  {
+   "id": 21,
+   "part": "verse2",
+   "ref": true,
+   "key": "The exact same woman as in the reference images, identical face, same blonde hair in a messy bun with loose strands, same tattooed forearms, black t-shirt, thin necklace, focused serious concentrated expression, lips closed, not smiling, sits on the floor in a dark apartment at night by a large window with blurred city lights behind the glass, hugging her knees, both arms around her knees, the open laptop glowing dimly on the floor beside her with its screen visible, looking at the laptop, wide medium shot.",
+   "prompt": "The blonde woman with a messy bun, tattooed forearms and a black t-shirt, with a focused serious expression, sits on the floor by the window and slowly types on the laptop on the floor, then stops and waits, looking at the screen, subtle motion, her face stays the same.",
+   "last": true,
+   "full": true
+  },
+  {
+   "id": 22,
+   "part": "verse2",
+   "key": "A small lonely house with one lit window in a dark valley at night, wires on poles running from the house into the distance, a magenta point of light on the wire near the house.",
+   "prompt": "A magenta pulse of light starts from the house and runs out along the wires into the night, the camera follows it."
+  },
+  {
+   "id": 23,
+   "part": "verse2",
+   "key": "A cliff above a sea of clouds at night, a lonely antenna mast with a small red light on the edge of the cliff, stars above.",
+   "prompt": "Slow aerial approach to the antenna mast on the cliff above the sea of clouds, the red light blinks, clouds drift."
+  },
+  {
+   "id": 24,
+   "part": "chorus2",
+   "key": "A long suspension bridge at night seen from high above, a cyan streak of light on one end and a magenta streak on the other end.",
+   "prompt": "The cyan and the magenta pulses race towards each other along the bridge, camera high above."
+  },
+  {
+   "id": 25,
+   "part": "chorus2",
+   "key": "Top down drone view of the roofs of a night city with glowing concentric rings of cyan light spreading over the streets.",
+   "prompt": "Rings of light spread over the roofs of the night city like sonar waves, top down drone shot, energetic."
+  },
+  {
+   "id": 26,
+   "part": "chorus2",
+   "ref": true,
+   "key": "The exact same woman as in the reference images, identical face, same blonde hair in a messy bun with loose strands, same tattooed forearms, black t-shirt, thin necklace, focused serious concentrated expression, lips closed, not smiling, running along an empty city embankment at night, side view, mid-stride, both arms visible, street lamps and their reflections on the river behind her, determined look, medium wide shot. Natural light blonde hair in a messy bun, not pink, not red. Hair tied in a bun, no ponytail.",
+   "prompt": "The blonde woman with a messy bun and a black t-shirt, with a focused serious expression, runs towards the camera along the empty embankment at night, the camera moves backwards in front of her at her speed, street lamps passing behind, her face stays the same.",
+   "full": true
+  },
+  {
+   "id": 27,
+   "part": "chorus2",
+   "key": "Macro view inside a dense web of glowing fiber optic strands, magenta and cyan points of light.",
+   "prompt": "A river of light pulses pours through the web of fiber strands, fast macro flythrough."
+  },
+  {
+   "id": 28,
+   "part": "chorus2",
+   "key": "A ground station with a row of large white satellite dishes at night under a sky full of stars.",
+   "prompt": "The row of satellite dishes turns slowly together under the starry sky, stars moving, time lapse."
+  },
+  {
+   "id": 29,
+   "part": "chorus2",
+   "key": "A cyan and a magenta point of light colliding in darkness in a bloom of bright sparks.",
+   "prompt": "The cyan and magenta lights collide and burst into a slowly blooming cloud of bright sparks."
+  },
+  {
+   "id": 30,
+   "part": "outro",
+   "ref": true,
+   "key": "The exact same woman as in the reference images, identical face, same blonde hair in a messy bun with loose strands, same tattooed forearms, black t-shirt, thin necklace, focused serious concentrated expression, lips closed, not smiling, sits at the desk in a dark apartment at night by a large window with blurred city lights behind the glass, looking up from the open plain dark laptop without any logo towards the window, the laptop screen visible and glowing warm, warm light on her face, calm relieved look, close medium shot. Natural light blonde hair in a messy bun, not pink, not red.",
+   "prompt": "The blonde woman with a messy bun, tattooed forearms and a black t-shirt, with a focused serious expression, slowly looks up from the laptop, breathes out with relief, warm light growing on her face, subtle motion, her face stays the same.",
+   "last": true,
+   "full": true,
+   "key_seed": 731
+  },
+  {
+   "id": 31,
+   "part": "outro",
+   "key": "Top down view of still dark water under the stars with one calm ring of cyan light on the surface.",
+   "prompt": "A single calm ring of light slowly spreads over the still dark water, top down, very slow."
+  },
+  {
+   "id": 32,
+   "part": "outro",
+   "key": "Early dawn glow on the horizon above a line of wooden power poles in the steppe, a faint point of light on the wires.",
+   "prompt": "One last faint pulse of light glides along the wires in the early dawn, static camera."
+  },
+  {
+   "id": 33,
+   "part": "outro",
+   "key": "A small glowing point of cyan light far away in darkness with a few dust particles.",
+   "prompt": "The small point of cyan light drifts away into darkness and fades out, dust particles settling."
+  }
+ ]
+}
