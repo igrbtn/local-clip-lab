@@ -35,6 +35,7 @@ All numbers are from the M5 Pro 24 GB, one job on the GPU at a time.
 | Same, all 121 frames denoised | `--decode-backend taehv-torch` | ~145 s | 11.7 GB |
 | Image-to-video 4 s 1280x704 | LTX-2.5 q8 `--distilled --low-ram` | 216-236 s | 22 GB |
 | Singing / talking 4 s | LTX-2.5 q8 `a2v --distilled --low-ram` | 393 s | 22 GB |
+| Talking 10.4 s (249 frames) | same | 787 s | 22 GB |
 
 A 4-minute clip of 68 scenes on FastMetal took about two hours of generation.
 
@@ -68,6 +69,13 @@ strength 0.6. LTX-2.5 does not need this.
 vocals from the song with Demucs first. Front-facing head-and-shoulders keyframes with no hands or objects
 near the face work best: a hand holding a cup smeared in the first try. Ask for "sings softly and with
 restraint", otherwise the expression turns theatrical. Mux the original audio over the result.
+
+**Talking head with slides** (`examples/lecture/`): a keyframe of the character next to a blank wall screen,
+the first slide warped onto the screen before animation (`screen.py`, corners measured once on the keyframe),
+voice from Piper `ru_RU-irina-medium`, then LTX `a2v` with "static locked-off camera, the screen stays still".
+The camera did not move (phase correlation 0.01 px over 10 s), so `overlay.py` pastes crisp slides over the
+generated screen by time and muxes the TTS voice. Generated text on screens is always mush; real slides on top
+are sharp. Write foreign product names phonetically for the TTS ("Эксчейндж").
 
 **What did not work on 24 GB**
 - Full Wan 2.2 VAE decode instead of the tiny TAEHV decoder: CPU fp32 did not finish in 35 min, MPS ran out
